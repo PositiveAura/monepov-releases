@@ -1,156 +1,144 @@
 <div align="center">
 
-<a href="https://github.com/PositiveAura/monepov-releases/releases/latest"><img src="assets/monepov-hero.jpg" alt="monepov — calm, local-first personal finance" width="100%" /></a>
+<a href="https://github.com/PositiveAura/monepov-releases/releases/latest">
+  <img src="assets/monepov-hero.jpg" alt="monepov — calm, local-first personal finance" width="100%" />
+</a>
+
+<br />
+
+# monepov
+
+### Personal finance, at peace.
+
+A calm, local-first money tracker for **Android** and **Windows**.
+
+<br />
+
+<a href="https://github.com/PositiveAura/monepov-releases/releases/latest"><img src="https://img.shields.io/badge/GET%20THE%20APP-Latest%20release-0F766E?style=for-the-badge" alt="Get the latest release" /></a>
+&nbsp;
+<a href="https://github.com/PositiveAura/monepov-releases"><img src="https://img.shields.io/badge/EXPLORE-Releases-1E293B?style=for-the-badge" alt="Explore releases" /></a>
 
 <br /><br />
 
-<h1>monepov</h1>
+<img src="https://img.shields.io/github/v/release/PositiveAura/monepov-releases?style=flat-square&label=latest%20version&color=0F766E" alt="Latest release" />
+&nbsp;
+<img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0 or newer" />
+&nbsp;
+<img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 and 11" />
+&nbsp;
+<img src="https://img.shields.io/badge/LOCAL--FIRST-Your%20data%2C%20your%20device-0F766E?style=flat-square" alt="Local-first" />
 
-<p><strong>Personal finance, at peace.</strong><br />
-A calm, local-first money tracker for Android and Windows.</p>
+<br /><br />
 
-<p>
-  <a href="https://github.com/PositiveAura/monepov-releases/releases/latest"><img src="https://img.shields.io/badge/Download-Android%20APK-0F766E?style=for-the-badge&logo=android&logoColor=white" alt="Download the Android APK" /></a>
-  <a href="https://github.com/PositiveAura/monepov-releases/releases/latest"><img src="https://img.shields.io/badge/Download-Windows-1E293B?style=for-the-badge&logo=windows&logoColor=white" alt="Download the Windows installer" /></a>
-</p>
-
-<p>
-  <img src="https://img.shields.io/github/v/release/PositiveAura/monepov-releases?style=flat-square&label=version&color=0F766E" alt="Latest release" />
-  <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0 or newer" />
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 and 11" />
-  <img src="https://img.shields.io/badge/data-local--first-0F766E?style=flat-square" alt="Local-first" />
-  <img src="https://img.shields.io/badge/builds-signed-334155?style=flat-square" alt="Signed release builds" />
-</p>
+<a href="#download">Download</a> &nbsp;·&nbsp;
+<a href="#made-for-calm">Made for calm</a> &nbsp;·&nbsp;
+<a href="#your-data-stays-yours">Your data</a> &nbsp;·&nbsp;
+<a href="#faq">FAQ</a>
 
 </div>
 
 ---
 
-## Overview
+## A quieter way to manage money
 
-monepov is a personal finance app built around calm. Instead of dashboards that shout for
-attention, it gives you a quiet place to see what you have, what you owe, and where it all
-goes — with your data living on your own device.
+monepov gives you a clear place to see what you have, what you owe, and where it goes — without turning your finances into another noisy dashboard.
 
-This repository is the official download page. Every build published here is a signed
-release, available for **Android** and **Windows**.
+Your financial life stays on your device. No mandatory account. No pressure. Just a thoughtful space to understand your money.
 
-## Why monepov
+> **This is the official download page** for monepov on Android and Windows. Get the latest version and release notes from the links below.
 
-- **Calm by design** — a focused, quiet interface instead of noise.
-- **Local-first** — your financial data stays on your device.
-- **Yours to organize** — money spaces, bills and insights that fit how you think.
-- **Easy updates** — install over the old version and keep everything.
-- **Honest distribution** — signed builds, straight from the source.
+## Download
 
-## Install
+| Platform | Download | Requirements |
+|:--|:--|:--|
+| **Android** | [Get the latest APK →](https://github.com/PositiveAura/monepov-releases/releases/latest) | Android 7.0 (Nougat) or newer |
+| **Windows** | [Get the latest installer →](https://github.com/PositiveAura/monepov-releases/releases/latest) | Windows 10 or 11, 64-bit |
 
 ### Android
 
-1. **Download** the latest APK from [Releases](https://github.com/PositiveAura/monepov-releases/releases/latest).
-2. **Allow the install** — when Android asks, allow *"install unknown apps"* for your
-   browser or file manager. This is normal for apps installed outside an app store.
-3. **Open the APK** and install it.
+1. Download the latest APK from [Releases](https://github.com/PositiveAura/monepov-releases/releases/latest).
+2. If prompted, allow your browser or file manager to **install unknown apps**.
+3. Open the downloaded APK and follow the install prompts.
 
-> Already using monepov? Install the new APK over the existing app — no uninstall needed,
-> and all of your data is kept.
-
-Requires Android 7.0 (Nougat) or newer.
+**Updating?** Install the new APK over your current version. You do not need to uninstall, and your data stays in place.
 
 ### Windows
 
-1. **Download** `Monepov-Setup-<version>.exe` from [Releases](https://github.com/PositiveAura/monepov-releases/releases/latest).
-2. **Run the installer.** It is unsigned, so Windows SmartScreen may show an unknown
-   publisher warning — choose **More info → Run anyway**.
-3. **Open monepov** from the Start menu or desktop shortcut.
+1. Download `Monepov-Setup-<version>.exe` from [Releases](https://github.com/PositiveAura/monepov-releases/releases/latest).
+2. Run the installer. Windows SmartScreen may show an unknown publisher warning because the installer is not code-signed. To continue, select **More info → Run anyway**.
+3. Open monepov from the Start menu or desktop shortcut.
 
-Requires Windows 10 or 11, 64-bit.
+## Made for calm
 
-## Updates
-
-- **In the app:** open **Settings → About → Check for updates**. monepov checks this
-  repository directly for new versions.
-- **On GitHub:** open [Releases](https://github.com/PositiveAura/monepov-releases/releases),
-  or click **Watch → Custom → Releases** at the top of this page to get notified.
+- **A quieter view** — see your money without attention-grabbing dashboards.
+- **Local-first by default** — your financial data lives on your device.
+- **Organized your way** — use money spaces, bills, and insights to fit how you think.
+- **Straightforward updates** — install over your existing app and keep your data.
+- **Official releases** — download builds directly from the monepov release page.
 
 ## Your data stays yours
 
-monepov is local-first: your financial data lives on your device, not on someone else's
-server. There is no mandatory account, and nothing is uploaded unless you choose to set up
-a backup or sync from **Settings → Storage & backup**.
+monepov works without an account. Your financial data stays on your device, and nothing is uploaded unless you choose to set up a backup or sync in **Settings → Storage & backup**.
 
-> Builds in this repository are signed with the same key from release to release, so
-> updates install cleanly over the previous version and keep all of your data.
+Android release builds use the same signing key from version to version, so updates install over the previous app and preserve its data. The Windows installer is not code-signed, so SmartScreen may show the warning described above.
+
+## Keep up to date
+
+- **In monepov:** go to **Settings → About → Check for updates**.
+- **On GitHub:** visit [Releases](https://github.com/PositiveAura/monepov-releases/releases) or choose **Watch → Custom → Releases** near the top of this page.
 
 ## FAQ
 
 <details>
 <summary><strong>Will updating erase my data?</strong></summary>
 
-No. Updates install over the existing app and keep all of your data.
+No. Install the new Android APK over the existing app; your data stays in place.
 
 </details>
 
 <details>
 <summary><strong>Do I need an account?</strong></summary>
 
-No. monepov works as a local-first app without signing in. Backups and optional cloud
-sync are available from **Settings → Storage & backup** if you want them.
+No. monepov works without signing in. Backups and optional cloud sync are available in **Settings → Storage & backup** if you choose to use them.
 
 </details>
 
 <details>
-<summary><strong>Why do I have to allow "unknown apps"?</strong></summary>
+<summary><strong>Why does Android ask me to allow unknown apps?</strong></summary>
 
-monepov is distributed directly from this page rather than through an app store, so
-Android asks for permission the first time you install it. You can revoke that permission
-afterwards in Android settings if you prefer.
+monepov is distributed directly from this page rather than through an app store. Android asks for permission the first time you install an APK from your browser or file manager. You can revoke that permission in Android settings later.
 
 </details>
 
 <details>
-<summary><strong>Why does Windows warn about an unknown publisher?</strong></summary>
+<summary><strong>Why does Windows show an unknown publisher warning?</strong></summary>
 
-The Windows installer is not code-signed, so SmartScreen flags it on first run. Choose
-**More info → Run anyway** to continue. The app itself is the same signed release built
-from the monepov source.
+The installer is not code-signed, so SmartScreen may flag it on first run. Select **More info → Run anyway** to continue.
 
 </details>
 
 <details>
-<summary><strong>Where can I see what changed in a release?</strong></summary>
+<summary><strong>Where can I read what changed?</strong></summary>
 
-Each version's notes are listed on the [Releases](https://github.com/PositiveAura/monepov-releases/releases) page.
+Each release includes its own notes on the [Releases page](https://github.com/PositiveAura/monepov-releases/releases).
 
 </details>
 
 <details>
 <summary><strong>Where is the source code?</strong></summary>
 
-The monepov source is maintained privately. This repository exists only to publish signed
-release builds.
+The monepov source is maintained privately. This public repository publishes official Android and Windows release builds.
 
 </details>
 
 ---
 
-## About this repository
-
-The monepov source code is maintained in a private repository. This public repository
-exists only to publish **signed** Android and Windows release builds, so anyone can
-download the official app.
-
-Found a bug or have a suggestion? Open an [issue](https://github.com/PositiveAura/monepov-releases/issues)
-— feedback is welcome.
-
 <div align="center">
 
-<br />
+**monepov** · Calm, local-first personal finance.
 
-**monepov** — calm, local-first personal finance.
-
-[Download](https://github.com/PositiveAura/monepov-releases/releases/latest) ·
-[Releases](https://github.com/PositiveAura/monepov-releases/releases) ·
-[Issues](https://github.com/PositiveAura/monepov-releases/issues)
+[Download latest](https://github.com/PositiveAura/monepov-releases/releases/latest) &nbsp;·&nbsp;
+[All releases](https://github.com/PositiveAura/monepov-releases/releases) &nbsp;·&nbsp;
+[Report an issue](https://github.com/PositiveAura/monepov-releases/issues)
 
 </div>
