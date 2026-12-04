@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f9f7" />
+    <link rel="apple-touch-icon" href="/monepov-releases/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="monepov" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="description" content="A calmer way to understand your everyday spending." />
+    <title>monepov — your money, in focus</title>
+    <script type="module" crossorigin src="/monepov-releases/assets/index-FCHwM-kM.js"></script>
+    <link rel="stylesheet" crossorigin href="/monepov-releases/assets/index-UYEuWfp3.css">
+  <link rel="manifest" href="/monepov-releases/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/monepov-releases/registerSW.js"></script></head>
+  <body>
+    <script>
+      try {
+        var saved = JSON.parse(localStorage.getItem('monepov-appearance') || '{}')
+        var menus = ['sage', 'ocean', 'plum', 'clay', 'rose', 'ink']
+        var pages = ['sage', 'ocean', 'plum', 'clay', 'rose', 'slate']
+        var modes = ['light', 'dark', 'system']
+        var cached = JSON.parse(localStorage.getItem('monepov-appearance-vars') || 'null')
+        var hasFill = cached && saved.fill && cached.fill === saved.fill
+        document.documentElement.dataset.menuTone = menus.indexOf(saved.menu) >= 0 ? saved.menu : 'sage'
+        document.documentElement.dataset.pageTone = pages.indexOf(saved.page) >= 0 ? saved.page : 'sage'
+        var mode = modes.indexOf(saved.mode) >= 0 ? saved.mode : 'system'
+        if (mode === 'system') mode = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.mode = mode
+        document.documentElement.style.colorScheme = mode
+        if (hasFill) {
+          var variant = cached.variants ? cached.variants[mode] : (cached.scheme === mode ? cached.vars : null)
+          if (variant) {
+            document.documentElement.dataset.fill = cached.fill
+            document.documentElement.dataset.scheme = mode
+            Object.keys(variant).forEach(function (key) {
+              document.documentElement.style.setProperty(key, variant[key])
+            })
+          }
+        }
+      } catch (e) {}
+    </script>
+    <div id="root"></div>
+  </body>
+</html>
